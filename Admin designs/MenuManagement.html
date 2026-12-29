@@ -1,0 +1,290 @@
+<!DOCTYPE html><html lang="en" style=""><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"outline-variant":"#dcc1b1","surface-container-highest":"#e1e3e4","on-secondary-fixed-variant":"#36485b","on-secondary":"#ffffff","inverse-on-surface":"#f0f1f2","surface-variant":"#e1e3e4","on-primary":"#ffffff","tertiary-fixed":"#fadbd8","on-secondary-container":"#526478","surface-bright":"#f8f9fa","secondary-fixed-dim":"#b5c8df","on-background":"#191c1d","secondary-container":"#cfe2f9","outline":"#897365","on-tertiary-fixed":"#281716","surface-container-high":"#e7e8e9","primary-fixed-dim":"#ffb783","on-tertiary-container":"#3f2d2b","on-primary-fixed-variant":"#713700","surface-container-low":"#f3f4f5","error-container":"#ffdad6","on-primary-container":"#502600","surface-tint":"#944a00","error":"#ba1a1a","primary-fixed":"#ffdcc5","on-surface-variant":"#564337","tertiary-container":"#ae9390","inverse-surface":"#2e3132","on-tertiary-fixed-variant":"#574240","background":"#f8f9fa","primary":"#944a00","primary-container":"#e67e22","on-tertiary":"#ffffff","on-surface":"#191c1d","surface-container":"#edeeef","surface":"#f8f9fa","inverse-primary":"#ffb783","tertiary-fixed-dim":"#ddc0bd","on-secondary-fixed":"#091d2e","secondary-fixed":"#d1e4fb","secondary":"#4e6073","on-primary-fixed":"#301400","surface-container-lowest":"#ffffff","surface-dim":"#d9dadb","on-error-container":"#93000a","tertiary":"#705957","on-error":"#ffffff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"24px","card-padding":"24px","margin-mobile":"16px","margin-desktop":"32px","base":"8px"},"fontFamily":{"headline-md":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"]},"fontSize":{"headline-md":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-lg":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg-mobile":["22px",{"lineHeight":"28px","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100..900&amp;display=swap" rel="stylesheet"></head><body class="bg-background font-body-md text-on-background"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest z-50 flex flex-col shadow-[1px_0_8px_rgba(0,0,0,0.02)]"><div class="mb-10 px-6 pt-6 flex flex-col">
+<div class="mb-4 px-2 flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-on-primary" style="font-variation-settings: &quot;FILL&quot; 1;">restaurant_menu</span>
+</div>
+<div>
+<h1 class="text-xl font-bold tracking-tight text-on-surface">MealMate</h1>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold opacity-70">Admin Portal</p>
+</div>
+</div>
+</div><nav class="flex-1 px-4 space-y-1" data-active-classes="bg-secondary-container text-on-secondary-container font-semibold"><a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors" data-path="dashboard" href="#"><span class="material-symbols-outlined">dashboard</span><span class="text-body-md">Dashboard</span></a><a aria-current="page" class="flex items-center gap-3 px-4 py-3 rounded-lg transition-colors bg-secondary-container text-on-secondary-container font-semibold" data-path="meal-plans" href="#"><span class="material-symbols-outlined">restaurant_menu</span><span class="text-body-md">Meal Plans</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors" data-path="subscribers" href="#"><span class="material-symbols-outlined">group</span><span class="text-body-md">Subscribers</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors" data-path="orders" href="#"><span class="material-symbols-outlined">shopping_bag</span><span class="text-body-md">Orders</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors" data-path="debits" href="#"><span class="material-symbols-outlined">account_balance_wallet</span><span class="text-body-md">Debits</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors" data-path="chat-hub" href="#"><span class="material-symbols-outlined">forum</span><span class="text-body-md">Chat Hub</span></a></nav><div class="mt-auto p-4 border-t border-surface-container-high space-y-4"><a class="flex items-center gap-3 px-4 py-3 rounded-xl text-error hover:bg-error/5 transition-colors group" href="#"><span class="material-symbols-outlined group-hover:rotate-12 transition-transform">logout</span><span class="font-medium text-sm">Logout</span></a></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl z-40 px-gutter flex items-center justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center gap-4 bg-surface-container-low px-4 py-2 rounded-full w-96"></div><div class="flex items-center gap-6"><button class="p-2 rounded-full bg-surface-variant/40 hover:bg-surface-variant/60 backdrop-blur-md transition-all flex items-center justify-center"><span class="material-symbols-outlined text-on-surface-variant">refresh</span></button><button class="relative p-2"><span class="material-symbols-outlined text-on-surface-variant">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full"></span></button><div class="flex items-center gap-3 pl-4 border-l border-outline-variant"><div class="text-right hidden sm:block"><div class="text-body-md font-semibold text-on-surface leading-none">Admin User</div><div class="text-label-sm text-on-surface-variant">Super Admin</div></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative pt-16 min-h-screen"><div class="flex flex-col w-full min-h-0">
+<!-- Main Content Layout -->
+<div class="grid grid-cols-12 gap-gutter p-gutter">
+<!-- Left Column: Configuration -->
+<div class="col-span-12 lg:col-span-8 space-y-8">
+<!-- Header & Top Controls -->
+<header class="flex flex-col gap-6">
+<div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Menu Management</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Configure daily meal options, pricing, and availability.</p>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-4 bg-surface-container-low p-4 rounded-2xl">
+<div class="flex items-center gap-4">
+<!-- Date Picker -->
+<div class="flex items-center gap-3 bg-surface-container-lowest px-4 py-2 rounded-xl shadow-sm cursor-pointer hover:bg-surface-bright transition-colors">
+<span class="material-symbols-outlined text-primary">calendar_today</span>
+<span class="font-body-md text-body-md font-semibold">Saturday, July 25, 2026</span>
+
+</div>
+<!-- Segmented Toggle -->
+<div class="flex bg-surface-container-high p-1 rounded-xl">
+<button class="px-6 py-2 rounded-lg font-label-sm text-label-sm bg-surface-container-lowest text-primary shadow-sm transition-all">Morning Meal</button>
+<button class="px-6 py-2 rounded-lg font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-all">Evening Meal</button>
+</div>
+</div>
+<!-- Status Toggle -->
+<div class="flex items-center gap-3 bg-surface-container-lowest px-4 py-2 rounded-xl shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Status:</span>
+<div class="flex items-center gap-2">
+<span class="font-body-md text-body-md font-bold text-primary">Published</span>
+<div class="w-10 h-5 bg-primary/20 rounded-full relative flex items-center px-1 cursor-pointer">
+<div class="w-3 h-3 bg-primary rounded-full absolute right-1"></div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- Global Daily Settings -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest p-card-padding rounded-2xl shadow-sm flex items-center justify-between group hover:shadow-md transition-all">
+<div class="flex items-center gap-4">
+<div class="p-3 rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div>
+<p class="text-label-sm font-label-sm text-on-surface-variant uppercase">Base Price</p>
+<p class="text-headline-md font-headline-md text-on-surface">₹100</p>
+</div>
+</div>
+<button class="text-primary hover:bg-primary/5 p-2 rounded-full transition-colors">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</div>
+<div class="bg-surface-container-lowest p-card-padding rounded-2xl shadow-sm flex items-center justify-between group hover:shadow-md transition-all">
+<div class="flex items-center gap-4">
+<div class="p-3 rounded-xl bg-secondary/10 text-secondary group-hover:bg-secondary group-hover:text-on-secondary transition-colors">
+<span class="material-symbols-outlined">alarm_on</span>
+</div>
+<div>
+<p class="text-label-sm font-label-sm text-on-surface-variant uppercase">Order Cut-off</p>
+<p class="text-headline-md font-headline-md text-on-surface">03:04 PM</p>
+</div>
+</div>
+<button class="text-primary hover:bg-primary/5 p-2 rounded-full transition-colors">
+<span class="material-symbols-outlined">schedule</span>
+</button>
+</div>
+</section>
+<!-- Menu Categories Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Starter -->
+<div class="bg-surface-container-lowest p-card-padding rounded-2xl shadow-sm flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">eco</span>
+<h3 class="font-headline-md text-headline-md">Starter</h3>
+</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Select 1</span>
+</div>
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-2 rounded-full text-body-md font-medium transition-all bg-primary text-on-primary shadow-md shadow-primary/20">Green Salad</button>
+<button class="px-4 py-2 rounded-full text-body-md font-medium transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest">Roasted Papad</button>
+<button class="px-4 py-2 rounded-full text-body-md font-medium transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest">Tomato Soup</button>
+</div>
+<div class="relative mt-2">
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-2 text-body-md focus:ring-2 focus:ring-primary/20 outline-none transition-all" placeholder="+ Add Custom Starter" type="text">
+</div>
+</div>
+<!-- Beverage -->
+<div class="bg-surface-container-lowest p-card-padding rounded-2xl shadow-sm flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">local_bar</span>
+<h3 class="font-headline-md text-headline-md">Beverage</h3>
+</div>
+</div>
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-2 rounded-full text-body-md font-medium transition-all bg-primary text-on-primary shadow-md shadow-primary/20">Masala Chaas</button>
+<button class="px-4 py-2 rounded-full text-body-md font-medium transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest">Mango Ras</button>
+<button class="px-4 py-2 rounded-full text-body-md font-medium transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest">Lassi</button>
+</div>
+<div class="relative mt-2">
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-2 text-body-md focus:ring-2 focus:ring-primary/20 outline-none transition-all" placeholder="+ Add Custom Beverage" type="text">
+</div>
+</div>
+<!-- Main Course -->
+<div class="bg-surface-container-lowest p-card-padding rounded-2xl shadow-sm flex flex-col gap-4 md:col-span-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">restaurant_menu</span>
+<h3 class="font-headline-md text-headline-md">Main Course</h3>
+</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Select multiple</span>
+</div>
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-2 rounded-full text-body-md font-medium transition-all bg-primary text-on-primary shadow-md shadow-primary/20">Bataka Nu Shaak</button>
+<button class="px-4 py-2 rounded-full text-body-md font-medium transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest">Shahi Paneer</button>
+<button class="px-4 py-2 rounded-full text-body-md font-medium transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest">Mix Veg</button>
+<button class="px-4 py-2 rounded-full text-body-md font-medium transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest">Aloo Matar</button>
+<button class="px-4 py-2 rounded-full text-body-md font-medium transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest">Baingan Bharta</button>
+</div>
+<div class="relative mt-2">
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 text-body-md focus:ring-2 focus:ring-primary/20 outline-none transition-all" placeholder="+ Add Custom Main Course" type="text">
+</div>
+</div>
+<!-- Bread -->
+<div class="bg-surface-container-lowest p-card-padding rounded-2xl shadow-sm flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">flatware</span>
+<h3 class="font-headline-md text-headline-md">Bread</h3>
+</div>
+<div class="flex items-center gap-2 bg-surface-container-low px-3 py-1 rounded-lg">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Extra ₹</span>
+<input class="w-8 bg-transparent text-body-md font-bold text-primary outline-none" type="number" value="5">
+</div>
+</div>
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-2 rounded-full text-body-md font-medium transition-all bg-primary text-on-primary shadow-md shadow-primary/20">Thepala</button>
+<button class="px-4 py-2 rounded-full text-body-md font-medium transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest">Roti</button>
+<button class="px-4 py-2 rounded-full text-body-md font-medium transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest">Puri</button>
+</div>
+<div class="relative mt-2">
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-2 text-body-md focus:ring-2 focus:ring-primary/20 outline-none transition-all" placeholder="+ Add Custom Bread" type="text">
+</div>
+</div>
+<!-- Rice/Dal -->
+<div class="bg-surface-container-lowest p-card-padding rounded-2xl shadow-sm flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">rice_bowl</span>
+<h3 class="font-headline-md text-headline-md">Rice/Dal</h3>
+</div>
+</div>
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-2 rounded-full text-body-md font-medium transition-all bg-primary text-on-primary shadow-md shadow-primary/20">Veg Pulav</button>
+<button class="px-4 py-2 rounded-full text-body-md font-medium transition-all bg-primary text-on-primary shadow-md shadow-primary/20">Dal</button>
+<button class="px-4 py-2 rounded-full text-body-md font-medium transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest">Kadhibadi</button>
+</div>
+<div class="relative mt-2">
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-2 text-body-md focus:ring-2 focus:ring-primary/20 outline-none transition-all" placeholder="+ Add Custom Option" type="text">
+</div>
+</div>
+<!-- Dessert -->
+<div class="bg-surface-container-lowest p-card-padding rounded-2xl shadow-sm flex flex-col gap-4 md:col-span-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">icecream</span>
+<h3 class="font-headline-md text-headline-md">Dessert</h3>
+</div>
+</div>
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-2 rounded-full text-body-md font-medium transition-all bg-primary text-on-primary shadow-md shadow-primary/20">Rasmalai</button>
+<button class="px-4 py-2 rounded-full text-body-md font-medium transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest">Moong Dal Halwa</button>
+<button class="px-4 py-2 rounded-full text-body-md font-medium transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest">Gulab Jamun</button>
+</div>
+<div class="relative mt-2">
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 text-body-md focus:ring-2 focus:ring-primary/20 outline-none transition-all" placeholder="+ Add Custom Dessert" type="text">
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Preview & Actions -->
+<div class="col-span-12 lg:col-span-4 lg:sticky lg:top-24 h-fit">
+<div class="bg-surface-container-lowest rounded-3xl shadow-xl overflow-hidden flex flex-col">
+<!-- Visual Accent -->
+<div class="h-32 bg-primary relative overflow-hidden">
+<div class="absolute inset-0 opacity-20" data-alt="A macro overhead shot of traditional Indian Gujarati thali with various vibrant dishes, stainless steel bowls, and fresh herbs, warm golden lighting, culinary aesthetic." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuAH1ORraTKNu_EKeI13WJGkRmyw2TD4ZJNX6xO_VXTzmnIZNFugoUk3ftIydAuB9cW8_fV4vhjX4jVZGoc0MDBerd8iUt_m5Baxivv6vRBgOYkDGUnyLYN0Z6nni2anC7fj28zYmEwa8MadJtJFwP38rtLYJNY1Vad-adRs4o4iJFJMUb_hKcVO0ACkAdvR-c-q2Z09v-CadAAUGzK4_YofNOT85YTe-a9IfbnVQI7JW0qPPCW30-IyVvajNV_3_JkRD1xM2oXpK3Q&quot;);"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-6">
+<h2 class="text-on-primary font-headline-md text-headline-md">Menu Preview</h2>
+<p class="text-on-primary/80 text-label-sm font-label-sm uppercase tracking-widest">July 25 • Morning Meal</p>
+</div>
+</div>
+<div class="p-8 space-y-8">
+<!-- Selection Summary -->
+<div class="space-y-4">
+<div class="flex justify-between items-center pb-2 border-b border-surface-container-high">
+<span class="text-label-sm font-label-sm text-on-surface-variant uppercase">Current Selections</span>
+<span class="bg-primary/10 text-primary text-[10px] font-bold px-2 py-0.5 rounded uppercase">Verified</span>
+</div>
+<div class="space-y-4">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+<p class="text-body-md text-on-surface leading-relaxed">
+<span class="font-bold">Main:</span> Bataka Nu Shaak, Shahi Paneer<br>
+<span class="font-bold">Sides:</span> Thepala, Veg Pulav, Dal<br>
+<span class="font-bold">Add-ons:</span> Green Salad, Masala Chaas<br>
+<span class="font-bold text-primary">Sweet:</span> Rasmalai
+                </p>
+</div>
+</div>
+</div>
+<!-- Price Calculation -->
+<div class="bg-surface-container-low p-6 rounded-2xl space-y-3">
+<div class="flex justify-between text-body-md">
+<span class="text-on-surface-variant">Base Meal Cost</span>
+<span class="font-semibold">₹100.00</span>
+</div>
+<div class="flex justify-between text-body-md">
+<span class="text-on-surface-variant">Taxes (incl.)</span>
+<span class="font-semibold">₹0.00</span>
+</div>
+<div class="pt-3 border-t border-surface-container-highest flex justify-between items-center">
+<span class="font-headline-md text-headline-md">Total Price</span>
+<span class="font-headline-md text-headline-md text-primary">₹100.00</span>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col gap-3">
+<button class="w-full py-4 bg-primary text-on-primary rounded-xl font-headline-md text-headline-md shadow-lg shadow-primary/30 hover:scale-[1.02] active:scale-95 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">publish</span>
+              Publish Menu
+            </button>
+<button class="w-full py-4 bg-transparent text-on-surface-variant hover:text-error hover:bg-error/5 rounded-xl font-body-lg text-body-lg transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">delete_sweep</span>
+              Clear Selections
+            </button>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple micro-interaction for selection chips
+  document.querySelectorAll('button.rounded-full').forEach(button => {
+    button.addEventListener('click', () => {
+      const isSelected = button.classList.contains('bg-primary');
+      if (isSelected) {
+        button.classList.remove('bg-primary', 'text-on-primary', 'shadow-md', 'shadow-primary/20');
+        button.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+      } else {
+        button.classList.add('bg-primary', 'text-on-primary', 'shadow-md', 'shadow-primary/20');
+        button.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+      }
+    });
+  });
+
+  // Animated numbers for price (placeholder effect)
+  const animateValue = (id, start, end, duration) => {
+    if (start === end) return;
+    const range = end - start;
+    let current = start;
+    const increment = end > start ? 1 : -1;
+    const stepTime = Math.abs(Math.floor(duration / range));
+    const timer = setInterval(() => {
+      current += increment;
+      // Note: This is just illustrative for the preview
+      if (current == end) {
+        clearInterval(timer);
+      }
+    }, stepTime);
+  };
+</script><footer class="mt-12 py-8 px-gutter bg-surface-container-low"><div class="flex flex-col md:flex-row items-center justify-between gap-4 max-w-7xl mx-auto"><div class="text-label-sm text-on-surface-variant">© 2024 MealMate Admin. All rights reserved.</div><nav class="flex items-center gap-6"><a class="text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a><a class="text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a><a class="text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Compliance</a></nav></div></footer></main></div>
+
+</body></html>

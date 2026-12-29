@@ -1,0 +1,286 @@
+<!DOCTYPE html><html lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>MealMate Admin - Orders</title>
+<!-- Tailwind CSS v3 CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Plus Jakarta Sans -->
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" class="">
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              primary: '#e67e22', // Main orange accent
+              secondary: '#f39c12',
+              bg: '#f8fafc',
+              sidebar: '#ffffff',
+            }
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-layout">
+    body {
+      background-color: #f8fafc;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .glass-effect {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    .sidebar-active {
+      background-color: #fdf2e9;
+      color: #e67e22;
+      border-right: 4px solid #e67e22;
+    }
+    /* Hide scrollbar but keep functionality */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="text-slate-800">
+<!-- BEGIN: Main Layout -->
+<div class="flex h-screen overflow-hidden">
+<!-- BEGIN: Sidebar -->
+<aside class="w-64 bg-white border-r border-slate-200 flex-shrink-0 flex flex-col" data-purpose="sidebar">
+<div class="mb-10 px-6 pt-6 flex flex-col">
+<div class="mb-4 px-2 flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-brand-primary flex items-center justify-center shadow-lg shadow-brand-primary/20">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: &quot;FILL&quot; 1;">restaurant_menu</span>
+</div>
+<div>
+<h1 class="text-xl font-bold tracking-tight text-slate-800">MealMate</h1>
+<p class="text-[10px] uppercase tracking-widest text-slate-400 font-bold opacity-70">Admin Portal</p>
+</div>
+</div>
+</div>
+<nav class="flex-1 px-4 space-y-1"><a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-slate-50 transition-all duration-200 group" href="#"><span class="material-symbols-outlined group-hover:scale-110 transition-transform">dashboard</span><span class="font-medium text-sm">Dashboard</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-slate-50 transition-all duration-200 group" href="#"><span class="material-symbols-outlined group-hover:scale-110 transition-transform">restaurant_menu</span><span class="font-medium text-sm">Meal Plans</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-slate-50 transition-all duration-200 group" href="#"><span class="material-symbols-outlined group-hover:scale-110 transition-transform">group</span><span class="font-medium text-sm">Subscribers</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-xl sidebar-active group" href="#"><span class="material-symbols-outlined group-hover:scale-110 transition-transform">payments</span><span class="font-semibold text-sm">Orders</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-slate-50 transition-all duration-200 group" href="#"><span class="material-symbols-outlined group-hover:scale-110 transition-transform">account_balance_wallet</span><span class="font-medium text-sm">Debits</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-slate-50 transition-all duration-200 group" href="#"><span class="material-symbols-outlined group-hover:scale-110 transition-transform">forum</span><span class="font-medium text-sm">Chat Hub</span></a></nav>
+<div class="mt-auto p-4 border-t border-slate-100 space-y-4"><button class="w-full bg-brand-primary text-white py-3.5 rounded-xl font-bold flex items-center justify-center gap-2 hover:bg-orange-600 transition-all hover:shadow-lg active:scale-95"><span class="material-symbols-outlined text-[20px]">add_circle</span>New Meal Plan</button><a class="flex items-center gap-3 px-4 py-3 rounded-xl text-red-500/80 hover:bg-red-50 transition-colors group" href="#"><span class="material-symbols-outlined group-hover:rotate-12 transition-transform">logout</span><span class="font-medium text-sm">Logout</span></a></div>
+</aside>
+<!-- END: Sidebar -->
+<!-- BEGIN: Content Area -->
+<main class="flex-1 flex flex-col min-w-0 overflow-hidden">
+<!-- BEGIN: Header -->
+<header class="h-20 bg-white/80 backdrop-blur-md border-b border-slate-200 flex items-center justify-between px-8 z-10" data-purpose="top-header">
+<div class="flex-1 max-w-xl">
+<div class="relative">
+<span class="absolute inset-y-0 left-0 pl-3 flex items-center text-slate-400">
+<svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</span>
+<input class="block w-full pl-10 pr-3 py-2 border border-slate-200 rounded-lg bg-slate-50 focus:bg-white focus:ring-brand-primary focus:border-brand-primary text-sm transition-all" placeholder="Search orders, customers..." type="text">
+</div>
+</div>
+<div class="flex items-center gap-6">
+<button class="glass-effect text-slate-600 px-4 py-2 rounded-lg flex items-center gap-2 hover:bg-white hover:shadow-sm transition-all border border-slate-200 text-sm font-medium">
+<svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+            Refresh
+          </button>
+<div class="flex items-center gap-3 border-l border-slate-200 pl-6">
+<button class="relative text-slate-500 hover:text-slate-700">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<span class="absolute top-0 right-0 block h-2 w-2 rounded-full bg-red-500 ring-2 ring-white"></span>
+</button>
+<div class="text-right">
+<p class="text-xs text-slate-400">Friday, July 24</p>
+<p class="text-sm font-bold text-green-600">System Online</p>
+</div>
+</div>
+</div>
+</header>
+<!-- END: Header -->
+<!-- BEGIN: Scrollable Main Content -->
+<div class="flex-1 overflow-y-auto p-8 no-scrollbar">
+<div class="max-w-6xl mx-auto">
+<!-- BEGIN: Section Header -->
+<div class="mb-8 flex items-end gap-3">
+<div class="bg-brand-primary/10 p-3 rounded-2xl">
+<svg class="h-8 w-8 text-brand-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div>
+<h1 class="text-3xl font-bold text-slate-800">Orders</h1>
+<p class="text-slate-500">Manage incoming orders and mark them as dispatched</p>
+</div>
+</div>
+<!-- END: Section Header -->
+<!-- BEGIN: Order List Container -->
+<div class="bg-white rounded-3xl shadow-sm border border-slate-100 overflow-hidden">
+<div class="p-6 border-b border-slate-50 flex items-center justify-between bg-slate-50/50">
+<h2 class="text-lg font-bold text-slate-700">All Orders</h2>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-500">Showing 42 total</span>
+</div>
+</div>
+<!-- BEGIN: List of Order Cards -->
+<div class="p-6 space-y-4">
+<!-- Card 1: Pending -->
+<div class="group bg-white border border-slate-100 rounded-2xl p-5 flex flex-col md:flex-row md:items-center justify-between gap-6 hover:shadow-md hover:border-brand-primary/20 transition-all" data-purpose="order-card">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-100 flex items-center justify-center font-bold text-slate-600">RA</div>
+<div>
+<div class="flex items-center gap-2">
+<h3 class="font-bold text-lg">rasshid</h3>
+<span class="flex items-center gap-1 text-xs bg-orange-50 text-orange-700 px-2 py-0.5 rounded-full font-medium">
+                        🌅 Morning
+                      </span>
+</div>
+<div class="flex items-center gap-4 mt-1 text-sm text-slate-500">
+<span class="font-semibold text-slate-700">₹100.00</span>
+<span class="">(Qty: 1 meal)</span>
+<span class="flex items-center gap-1">
+<svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+                        24 Jul 2026
+                      </span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="px-4 py-1.5 rounded-full bg-amber-50 text-amber-700 text-xs font-bold flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+                    ⌛ Pending
+                  </span>
+<button class="bg-brand-primary hover:bg-orange-600 text-white px-5 py-2 rounded-xl text-sm font-bold flex items-center gap-2 shadow-sm shadow-brand-primary/20 transition-colors">
+                    🚚 Dispatch
+                  </button>
+</div>
+</div>
+<!-- Card 2: Dispatched -->
+<div class="bg-white border border-slate-100 rounded-2xl p-5 flex flex-col md:flex-row md:items-center justify-between gap-6 hover:shadow-sm transition-all" data-purpose="order-card">
+<div class="flex items-center gap-4 opacity-80">
+<div class="w-12 h-12 rounded-full bg-slate-100 flex items-center justify-center font-bold text-slate-600">RA</div>
+<div>
+<div class="flex items-center gap-2">
+<h3 class="font-bold text-lg">rasshid</h3>
+<span class="flex items-center gap-1 text-xs bg-orange-50 text-orange-700 px-2 py-0.5 rounded-full font-medium">
+                        🌅 Morning
+                      </span>
+</div>
+<div class="flex items-center gap-4 mt-1 text-sm text-slate-500">
+<span class="font-semibold text-slate-700">₹100.00</span>
+<span class="">(Qty: 1 meal)</span>
+<span class="flex items-center gap-1">
+<svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+                        21 Jul 2026
+                      </span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="px-4 py-1.5 rounded-full bg-blue-50 text-blue-700 text-xs font-bold flex items-center gap-2">
+                    🏃 Dispatched
+                  </span>
+<button class="text-slate-400 hover:text-brand-primary px-4 py-2 rounded-xl text-sm font-semibold transition-colors border border-transparent hover:border-slate-100">
+                    View Details
+                  </button>
+</div>
+</div>
+<!-- Card 3: Reached (Complex Quantity) -->
+<div class="bg-white border border-slate-100 rounded-2xl p-5 flex flex-col md:flex-row md:items-center justify-between gap-6 hover:shadow-sm transition-all" data-purpose="order-card">
+<div class="flex items-center gap-4 opacity-70">
+<div class="w-12 h-12 rounded-full bg-slate-100 flex items-center justify-center font-bold text-slate-600">MU</div>
+<div>
+<div class="flex items-center gap-2">
+<h3 class="font-bold text-lg">MUKHTAR</h3>
+<span class="flex items-center gap-1 text-xs bg-orange-50 text-orange-700 px-2 py-0.5 rounded-full font-medium">
+                        🌅 Morning
+                      </span>
+</div>
+<div class="flex items-center gap-4 mt-1 text-sm text-slate-500">
+<span class="font-semibold text-slate-700">₹313.50</span>
+<span class="">(Qty: 3 meals + 3 extra rotis)</span>
+<span class="flex items-center gap-1">
+<svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+                        21 Jul 2026
+                      </span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="px-4 py-1.5 rounded-full bg-green-50 text-green-700 text-xs font-bold flex items-center gap-2">
+                    ✅ Reached
+                  </span>
+<button class="text-slate-400 hover:text-brand-primary px-4 py-2 rounded-xl text-sm font-semibold transition-colors">
+                    View History
+                  </button>
+</div>
+</div>
+<!-- Card 4: Reached -->
+<div class="bg-white border border-slate-100 rounded-2xl p-5 flex flex-col md:flex-row md:items-center justify-between gap-6 hover:shadow-sm transition-all" data-purpose="order-card">
+<div class="flex items-center gap-4 opacity-70">
+<div class="w-12 h-12 rounded-full bg-slate-100 flex items-center justify-center font-bold text-slate-600">KA</div>
+<div>
+<div class="flex items-center gap-2">
+<h3 class="font-bold text-lg">kamiyav</h3>
+<span class="flex items-center gap-1 text-xs bg-orange-50 text-orange-700 px-2 py-0.5 rounded-full font-medium">
+                        🌅 Morning
+                      </span>
+</div>
+<div class="flex items-center gap-4 mt-1 text-sm text-slate-500">
+<span class="font-semibold text-slate-700">₹309.00</span>
+<span class="">(Qty: 3 meals + 2 extra rotis)</span>
+<span class="flex items-center gap-1">
+<svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+                        21 Jul 2026
+                      </span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="px-4 py-1.5 rounded-full bg-green-50 text-green-700 text-xs font-bold flex items-center gap-2">
+                    ✅ Reached
+                  </span>
+</div>
+</div>
+</div>
+<!-- END: List of Order Cards -->
+<!-- BEGIN: Pagination/Footer inside card -->
+<div class="p-6 border-t border-slate-50 flex items-center justify-between bg-slate-50/20">
+<p class="text-sm text-slate-500">Showing 4 of 42 active orders</p>
+<div class="flex gap-2">
+<button class="w-10 h-10 flex items-center justify-center rounded-xl border border-slate-200 text-slate-400 hover:bg-white transition-colors cursor-not-allowed" disabled="">
+<svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M15 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl border border-slate-200 text-slate-600 hover:bg-white hover:text-brand-primary transition-colors">
+<svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+</div>
+</div>
+<!-- END: Pagination/Footer inside card -->
+</div>
+<!-- END: Order List Container -->
+</div>
+</div>
+<!-- END: Scrollable Main Content -->
+<!-- BEGIN: Footer -->
+<footer class="h-16 bg-white border-t border-slate-200 px-8 flex items-center justify-between text-sm text-slate-500" data-purpose="site-footer">
+<div class="flex items-center gap-4">
+<span class="font-bold text-slate-800">MealMate</span>
+<span class="h-4 w-px bg-slate-200"></span>
+<p class="">© 2024 MealMate Tiffin Service. All rights reserved.</p>
+</div>
+<div class="flex gap-6">
+
+
+
+</div>
+</footer>
+<!-- END: Footer -->
+</main>
+<!-- END: Content Area -->
+</div>
+<!-- END: Main Layout -->
+
+
+</body></html>

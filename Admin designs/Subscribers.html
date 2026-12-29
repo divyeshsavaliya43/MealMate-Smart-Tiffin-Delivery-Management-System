@@ -1,0 +1,451 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>User History - MealMate Admin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100..900&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#cfe2f9",
+                        "outline-variant": "#dcc1b1",
+                        "on-error-container": "#93000a",
+                        "surface-container-low": "#f3f4f5",
+                        "primary-fixed": "#ffdcc5",
+                        "surface-container-highest": "#e1e3e4",
+                        "primary": "#944a00",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e1e3e4",
+                        "tertiary-fixed-dim": "#ddc0bd",
+                        "on-primary": "#ffffff",
+                        "on-background": "#191c1d",
+                        "primary-container": "#e67e22",
+                        "on-secondary-container": "#526478",
+                        "on-primary-fixed": "#301400",
+                        "inverse-surface": "#2e3132",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#f8f9fa",
+                        "background": "#f8f9fa",
+                        "on-tertiary-fixed": "#281716",
+                        "tertiary": "#705957",
+                        "error": "#ba1a1a",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-dim": "#d9dadb",
+                        "surface-container-high": "#e7e8e9",
+                        "surface-container": "#edeeef",
+                        "surface-tint": "#944a00",
+                        "primary-fixed-dim": "#ffb783",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#574240",
+                        "on-tertiary-container": "#3f2d2b",
+                        "outline": "#897365",
+                        "on-surface": "#191c1d",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#ffb783",
+                        "tertiary-fixed": "#fadbd8",
+                        "on-surface-variant": "#564337",
+                        "on-primary-container": "#502600",
+                        "secondary-fixed-dim": "#b5c8df",
+                        "on-secondary-fixed-variant": "#36485b",
+                        "surface-bright": "#f8f9fa",
+                        "secondary": "#4e6073",
+                        "tertiary-container": "#ae9390",
+                        "secondary-fixed": "#d1e4fb",
+                        "on-primary-fixed-variant": "#713700",
+                        "on-secondary-fixed": "#091d2e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "card-padding": "24px",
+                        "margin-desktop": "32px",
+                        "margin-mobile": "16px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["22px", {"lineHeight": "28px", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- SideNavBar Anchor -->
+<aside class="fixed left-0 top-0 h-screen w-60 bg-surface-container-lowest shadow-sm flex flex-col p-4 z-50">
+<div class="mb-10 flex items-center gap-3 px-2">
+<div class="w-10 h-10 bg-primary-container rounded-lg flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">restaurant_menu</span>
+</div>
+<div>
+<h1 class="font-headline-md text-headline-md font-bold text-primary">MealMate</h1>
+<p class="text-xs text-secondary opacity-70">Admin Portal</p>
+</div>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-3 px-3 py-2 text-secondary hover:bg-surface-container-high transition-colors rounded-lg font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-secondary hover:bg-surface-container-high transition-colors rounded-lg font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined">restaurant_menu</span>
+<span>Meal Plans</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 bg-primary-container text-on-primary-container rounded-lg font-semibold font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">group</span>
+<span>Subscribers</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-secondary hover:bg-surface-container-high transition-colors rounded-lg font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined">local_shipping</span>
+<span>Deliveries</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-secondary hover:bg-surface-container-high transition-colors rounded-lg font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span>Analytics</span>
+</a>
+</nav>
+<button class="mt-4 mb-8 w-full py-3 px-4 bg-primary text-on-primary rounded-xl font-semibold shadow-sm hover:opacity-90 active:scale-95 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">add</span>
+            New Meal Plan
+        </button>
+<div class="border-t border-outline-variant pt-4 space-y-2">
+<a class="flex items-center gap-3 px-3 py-2 text-secondary hover:bg-surface-container-high transition-colors rounded-lg font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span>Settings</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-secondary hover:bg-surface-container-high transition-colors rounded-lg font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined text-error">logout</span>
+<span>Logout</span>
+</a>
+</div>
+</aside>
+<!-- TopNavBar Anchor -->
+<header class="fixed top-0 right-0 w-[calc(100%-240px)] h-16 bg-surface flex items-center justify-between px-8 py-3 z-40">
+<div class="flex items-center flex-1 max-w-xl">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full bg-surface-container-low border-none focus:ring-1 focus:ring-primary rounded-xl pl-10 pr-4 py-2 text-body-md" placeholder="Search subscribers or transaction history..." type="text">
+</div>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-on-surface-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined">help</span>
+</button>
+<div class="h-8 w-px bg-outline-variant"></div>
+<div class="flex items-center gap-3">
+<div class="text-right">
+<p class="text-body-md font-bold text-on-surface">Admin User</p>
+<p class="text-[10px] text-secondary uppercase tracking-wider">Manager</p>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-primary-fixed overflow-hidden">
+<img alt="Admin Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPLuRtSZIRtDuPn8AKviwTkAGaLuTBzjuUEKYGMekRvuclc6yTp9y5MIAkEN3Oe8zAy1iJLWoM3fuySFdTtG6FKOF7JIKtYoiL2iWHlMaylb5DAmVbL3TyDJKDNjsk7lWOQRTcnj48iEsfoygA5aCQGPn4QHeH-1dA_cg2GaDM3QFFvS1yoshf983L4Us-mjH_6gojfq4TDztEfcuVU2f-1BAg-Cemguyy4ygAKr7POy7Ft8-TNmSk1UKCpkKSWgNAfO2t9LW6ajA">
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="ml-60 pt-24 pb-32 px-margin-desktop min-h-screen">
+<!-- Page Header -->
+<div class="flex justify-between items-end mb-8">
+<div>
+<nav class="flex items-center gap-2 text-label-sm text-on-secondary-container mb-2">
+<span>Subscribers</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary">User History</span>
+</nav>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">User Delivery History</h2>
+<p class="text-body-lg text-secondary">Detailed breakdown of meal performance and payments for October 2024.</p>
+</div>
+<div class="flex gap-3">
+<button class="px-4 py-2 border border-outline text-on-surface-variant rounded-lg flex items-center gap-2 hover:bg-surface-container-low transition-all">
+<span class="material-symbols-outlined text-[20px]">calendar_today</span>
+                    October 2024
+                </button>
+<button class="px-4 py-2 bg-on-surface text-surface rounded-lg flex items-center gap-2 hover:opacity-90 transition-all">
+<span class="material-symbols-outlined text-[20px]">download</span>
+                    Export Report
+                </button>
+</div>
+</div>
+<!-- History Content (Bento Style & List) -->
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Summary Stats (Top Cards) -->
+<div class="col-span-12 lg:col-span-4 bg-surface-container-lowest p-card-padding rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-surface-container flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="p-2 bg-primary-fixed rounded-lg text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">payments</span>
+</span>
+<span class="text-label-sm text-secondary">+12.5% from last month</span>
+</div>
+<p class="text-label-sm text-secondary uppercase font-bold tracking-widest">Revenue Collected</p>
+<h3 class="font-headline-lg text-headline-lg text-on-surface mt-1">$14,240.50</h3>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-4 bg-surface-container-lowest p-card-padding rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-surface-container flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="p-2 bg-secondary-fixed rounded-lg text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+</span>
+<span class="text-label-sm text-secondary">98.2% Accuracy</span>
+</div>
+<p class="text-label-sm text-secondary uppercase font-bold tracking-widest">Total Meals Delivered</p>
+<h3 class="font-headline-lg text-headline-lg text-on-surface mt-1">1,842</h3>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-4 bg-surface-container-lowest p-card-padding rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-surface-container flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="p-2 bg-tertiary-fixed rounded-lg text-tertiary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">verified</span>
+</span>
+<span class="text-label-sm text-secondary">Active Plans</span>
+</div>
+<p class="text-label-sm text-secondary uppercase font-bold tracking-widest">Average Completion</p>
+<h3 class="font-headline-lg text-headline-lg text-on-surface mt-1">94.8%</h3>
+</div>
+</div>
+<!-- Detailed List Section -->
+<div class="col-span-12 bg-surface-container-lowest rounded-2xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] overflow-hidden border border-surface-container">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low">
+<th class="px-8 py-4 font-label-sm text-label-sm text-secondary uppercase tracking-widest border-b border-outline-variant">Customer Name</th>
+<th class="px-8 py-4 font-label-sm text-label-sm text-secondary uppercase tracking-widest border-b border-outline-variant">Meals Delivered</th>
+<th class="px-8 py-4 font-label-sm text-label-sm text-secondary uppercase tracking-widest border-b border-outline-variant">Completion</th>
+<th class="px-8 py-4 font-label-sm text-label-sm text-secondary uppercase tracking-widest border-b border-outline-variant text-right">Amount Paid</th>
+<th class="px-8 py-4 font-label-sm text-label-sm text-secondary uppercase tracking-widest border-b border-outline-variant text-center">Status</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container">
+<!-- Row 1 -->
+<tr class="hover:bg-surface transition-colors cursor-pointer group">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center font-bold text-primary">KA</div>
+<div>
+<p class="font-body-md font-bold text-on-surface">kharodiya anis</p>
+<p class="text-xs text-secondary">ID: #MATE-1029</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-6">
+<div class="flex items-center gap-2">
+<span class="font-body-lg text-on-surface">28</span>
+<span class="text-xs text-secondary opacity-60">/ 30 meals</span>
+</div>
+</td>
+<td class="px-8 py-6">
+<div class="w-32 h-2 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[93%]" style="width: 93.3%;"></div>
+</div>
+<span class="text-xs font-bold text-primary mt-1 inline-block">93.3%</span>
+</td>
+<td class="px-8 py-6 text-right font-body-lg font-bold text-on-surface">$280.00</td>
+<td class="px-8 py-6 text-center">
+<span class="px-3 py-1 bg-green-100 text-green-700 text-label-sm rounded-full font-bold">PAID</span>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface transition-colors cursor-pointer group">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center font-bold text-secondary">KV</div>
+<div>
+<p class="font-body-md font-bold text-on-surface">Kasimhussain Vijapura</p>
+<p class="text-xs text-secondary">ID: #MATE-2204</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-6">
+<div class="flex items-center gap-2">
+<span class="font-body-lg text-on-surface">30</span>
+<span class="text-xs text-secondary opacity-60">/ 30 meals</span>
+</div>
+</td>
+<td class="px-8 py-6">
+<div class="w-32 h-2 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary w-full"></div>
+</div>
+<span class="text-xs font-bold text-primary mt-1 inline-block">100%</span>
+</td>
+<td class="px-8 py-6 text-right font-body-lg font-bold text-on-surface">$315.50</td>
+<td class="px-8 py-6 text-center">
+<span class="px-3 py-1 bg-green-100 text-green-700 text-label-sm rounded-full font-bold">PAID</span>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface transition-colors cursor-pointer group">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center font-bold text-tertiary">MT</div>
+<div>
+<p class="font-body-md font-bold text-on-surface">Mohsin Thawara</p>
+<p class="text-xs text-secondary">ID: #MATE-0891</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-6">
+<div class="flex items-center gap-2">
+<span class="font-body-lg text-on-surface">26</span>
+<span class="text-xs text-secondary opacity-60">/ 30 meals</span>
+</div>
+</td>
+<td class="px-8 py-6">
+<div class="w-32 h-2 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[86%]" style="width: 86.6%;"></div>
+</div>
+<span class="text-xs font-bold text-primary mt-1 inline-block">86.6%</span>
+</td>
+<td class="px-8 py-6 text-right font-body-lg font-bold text-on-surface">$260.00</td>
+<td class="px-8 py-6 text-center">
+<span class="px-3 py-1 bg-green-100 text-green-700 text-label-sm rounded-full font-bold">PAID</span>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface transition-colors cursor-pointer group">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center font-bold text-primary">RA</div>
+<div>
+<p class="font-body-md font-bold text-on-surface">rasshid ali</p>
+<p class="text-xs text-secondary">ID: #MATE-4412</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-6">
+<div class="flex items-center gap-2">
+<span class="font-body-lg text-on-surface">29</span>
+<span class="text-xs text-secondary opacity-60">/ 30 meals</span>
+</div>
+</td>
+<td class="px-8 py-6">
+<div class="w-32 h-2 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[96%]" style="width: 96.6%;"></div>
+</div>
+<span class="text-xs font-bold text-primary mt-1 inline-block">96.6%</span>
+</td>
+<td class="px-8 py-6 text-right font-body-lg font-bold text-on-surface">$295.00</td>
+<td class="px-8 py-6 text-center">
+<span class="px-3 py-1 bg-yellow-100 text-yellow-700 text-label-sm rounded-full font-bold">PENDING</span>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-surface transition-colors cursor-pointer group">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center font-bold text-secondary">KM</div>
+<div>
+<p class="font-body-md font-bold text-on-surface">khuja mohammad</p>
+<p class="text-xs text-secondary">ID: #MATE-1192</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-6">
+<div class="flex items-center gap-2">
+<span class="font-body-lg text-on-surface">30</span>
+<span class="text-xs text-secondary opacity-60">/ 30 meals</span>
+</div>
+</td>
+<td class="px-8 py-6">
+<div class="w-32 h-2 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary w-full"></div>
+</div>
+<span class="text-xs font-bold text-primary mt-1 inline-block">100%</span>
+</td>
+<td class="px-8 py-6 text-right font-body-lg font-bold text-on-surface">$315.50</td>
+<td class="px-8 py-6 text-center">
+<span class="px-3 py-1 bg-green-100 text-green-700 text-label-sm rounded-full font-bold">PAID</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Footer Summary Anchor -->
+<div class="bg-surface-container-high p-8 flex items-center justify-between border-t border-outline-variant">
+<div class="flex items-center gap-8">
+<div>
+<p class="text-label-sm text-on-secondary-container uppercase font-bold tracking-widest">Total Users</p>
+<p class="font-headline-md text-headline-md text-on-surface">05 Customers</p>
+</div>
+<div class="w-px h-10 bg-outline-variant"></div>
+<div>
+<p class="text-label-sm text-on-secondary-container uppercase font-bold tracking-widest">Total Deliveries</p>
+<p class="font-headline-md text-headline-md text-on-surface">143 Meals</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-label-sm text-on-secondary-container uppercase font-bold tracking-widest">Grand Total (Month)</p>
+<p class="font-headline-lg text-headline-lg text-primary">$1,466.00</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Anchor -->
+<footer class="ml-60 w-[calc(100%-240px)] py-6 mt-auto bg-surface-container-low border-t border-outline-variant flex flex-row justify-between items-center px-gutter">
+<p class="font-label-sm text-label-sm text-secondary">© 2024 MealMate Admin. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="font-label-sm text-label-sm text-on-secondary-container hover:underline transition-opacity hover:opacity-80" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-secondary-container hover:underline transition-opacity hover:opacity-80" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-on-secondary-container hover:underline transition-opacity hover:opacity-80" href="#">Support</a>
+</div>
+<p class="font-label-sm font-bold text-primary">MealMate System v2.4.1</p>
+</footer>
+<!-- Overlay / FAB (Contextual for Dashboard/History) -->
+<button class="fixed bottom-8 right-8 w-14 h-14 bg-primary text-on-primary rounded-full shadow-lg flex items-center justify-center active:scale-90 transition-transform z-50">
+<span class="material-symbols-outlined">print</span>
+</button>
+<script>
+        // Simple micro-interaction for rows
+        document.querySelectorAll('tbody tr').forEach(row => {
+            row.addEventListener('mouseenter', () => {
+                row.querySelector('.material-symbols-outlined')?.classList.add('scale-110');
+            });
+            row.addEventListener('mouseleave', () => {
+                row.querySelector('.material-symbols-outlined')?.classList.remove('scale-110');
+            });
+        });
+    </script>
+</body></html>
