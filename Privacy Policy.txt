@@ -1,0 +1,170 @@
+# Privacy Policy
+
+**Effective Date:** August 1, 2026
+
+**Application:** MealMate – Smart Tiffin Delivery System
+
+**Tagline:** *Made with Love, Delivered Fresh*
+
+**Copyright:** © 2026 MealMate Nourishing Moments. All Rights Reserved.
+
+---
+
+## 1. Introduction
+
+MealMate ("MealMate", "we", "our", or "us") values your privacy and is committed to protecting your personal information. This Privacy Policy explains how we collect, use, store, and protect your information when you use the MealMate Smart Tiffin Delivery System.
+
+By creating an account or using our services, you agree to the practices described in this Privacy Policy.
+
+---
+
+# 2. Information We Collect
+
+We may collect the following information:
+
+## Personal Information
+
+* Full Name
+* Mobile Number
+* Email Address
+* Delivery Address
+
+  * Area/Group
+  * Room Number
+  * Landmark
+
+## Order Information
+
+* Daily meal selections
+* Extra roti quantity
+* Order timestamps
+* Order history
+* Cancellation history
+* Delivery status
+
+## Payment & Debit Ledger Information
+
+* Outstanding debit balance
+* Payment history
+* Partial payment records
+* Settlement history
+* Payment receipts
+
+## Support Information
+
+* In-app chat conversations
+* Customer feedback
+* Support requests
+
+---
+
+# 3. How We Use Your Information
+
+Your information is used to:
+
+* Process and manage meal orders.
+* Deliver meals to the correct address.
+* Track delivery progress.
+* Maintain your Debit Ledger.
+* Process payment settlements.
+* Send SMS notifications.
+* Send Email notifications.
+* Provide customer support.
+* Improve our services and application performance.
+* Detect fraud and unauthorized access.
+* Protect platform security.
+
+---
+
+# 4. Authentication & Security
+
+MealMate uses modern security practices including:
+
+* JWT-based secure authentication
+* Password hashing using bcrypt/PBKDF2
+* SSL/TLS encrypted communication
+* Super Admin Email OTP verification
+* OTP validity of 5 minutes
+* Secure backend authorization
+
+Although we take reasonable precautions, no online service can guarantee absolute security.
+
+---
+
+# 5. Third-Party Services
+
+MealMate uses trusted third-party providers including:
+
+* Fast2SMS for SMS notifications
+* Gmail SMTP for email notifications and Super Admin OTP
+* Secure hosting and infrastructure providers
+
+We do **not** sell, rent, or trade your personal information to third parties.
+
+Information is shared only when necessary to provide our services or comply with legal obligations.
+
+---
+
+# 6. Data Retention
+
+We retain your information only for as long as necessary to:
+
+* Maintain your account
+* Preserve order history
+* Maintain financial records
+* Resolve disputes
+* Meet legal requirements
+
+After deletion requests, certain records may be retained where required by law.
+
+---
+
+# 7. Your Rights
+
+You may request to:
+
+* View your personal information
+* Correct inaccurate information
+* Update delivery details
+* Delete your account
+* Request removal of personal information (subject to legal obligations)
+
+Requests may be submitted through our support team.
+
+---
+
+# 8. Cookies & Session Data
+
+MealMate may use browser storage and authentication tokens to:
+
+* Keep you signed in
+* Improve performance
+* Maintain secure sessions
+
+These technologies do not collect unnecessary personal information.
+
+---
+
+# 9. Children's Privacy
+
+MealMate is intended for users who are legally permitted to enter into service agreements. We do not knowingly collect information from children without appropriate authorization.
+
+---
+
+# 10. Policy Updates
+
+We may update this Privacy Policy periodically. Continued use of MealMate after updates constitutes acceptance of the revised policy.
+
+---
+
+# 11. Contact Us
+
+For any privacy-related questions or requests:
+
+**Email:** [support.mealmate.team@gmail.com](mailto:support.mealmate.team@gmail.com)
+
+**Phone:** +91 97233 52315
+
+Thank you for trusting MealMate.
+
+**© 2026 MealMate Nourishing Moments. All Rights Reserved.**

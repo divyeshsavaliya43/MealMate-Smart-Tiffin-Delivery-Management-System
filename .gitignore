@@ -1,0 +1,55 @@
+# ─────────────────────────────────────────────
+# Tiffin Management System – .gitignore
+# ─────────────────────────────────────────────
+
+# ── Environment & Secrets ────────────────────
+.env
+*.env
+!.env.example
+
+# ── Python ───────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual Environments ─────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── Django ───────────────────────────────────
+*.log
+local_settings.py
+staticfiles/
+media/
+db.sqlite3
+
+# ── Node / Frontend ──────────────────────────
+node_modules/
+frontend/dist/
+frontend/.cache/
+.npm
+
+# ── Docker ───────────────────────────────────
+*.override.yml
+
+# ── IDE ──────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Testing ──────────────────────────────────
+.coverage
+htmlcov/
+.pytest_cache/

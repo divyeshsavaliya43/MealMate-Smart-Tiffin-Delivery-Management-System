@@ -1,0 +1,150 @@
+# Terms of Service
+
+**Effective Date:** August 1, 2026
+
+Welcome to **MealMate – Smart Tiffin Delivery System**.
+
+By registering an account or using MealMate, you agree to these Terms of Service.
+
+---
+
+# 1. Eligibility
+
+You must provide accurate information while registering.
+
+You are responsible for maintaining the confidentiality of your account credentials.
+
+---
+
+# 2. User Accounts
+
+Customers may:
+
+* Register using phone number and password.
+* Manage their profile.
+* Place meal orders.
+* View payment history.
+* Track deliveries.
+* Chat with support.
+
+Admins are authorized personnel responsible for operational management.
+
+---
+
+# 3. Orders
+
+Orders may be placed according to the daily menu.
+
+Meal availability depends on kitchen capacity.
+
+MealMate reserves the right to reject or cancel orders where necessary.
+
+---
+
+# 4. Order Cancellation
+
+Customers may cancel orders before they are accepted or dispatched.
+
+Once an order has been dispatched, cancellation may not be possible except in exceptional circumstances approved by MealMate.
+
+Repeated abuse of cancellation features may result in account restrictions.
+
+---
+
+# 5. Pricing
+
+Prices displayed within the application are subject to change.
+
+Applicable prices at the time of order confirmation shall apply.
+
+---
+
+# 6. Debit Ledger & Payments
+
+MealMate maintains a Debit Ledger for each customer.
+
+The ledger records:
+
+* Outstanding balances
+* Partial payments
+* Complete settlements
+* Payment reversals (where applicable)
+
+Customers agree to settle outstanding balances within the communicated payment period.
+
+Failure to clear dues may result in temporary suspension of ordering privileges.
+
+---
+
+# 7. Delivery
+
+Customers are responsible for providing:
+
+* Correct address
+* Room number
+* Landmark
+* Contact information
+
+MealMate is not responsible for delays caused by incorrect or incomplete address information.
+
+---
+
+# 8. User Responsibilities
+
+Users agree to:
+
+* Provide accurate information.
+* Use respectful language in support chat.
+* Not abuse or threaten staff.
+* Not misuse the platform.
+* Not attempt unauthorized access.
+
+Accounts violating these rules may be suspended or terminated.
+
+---
+
+# 9. Intellectual Property
+
+All content, software, branding, logos, graphics, and technology remain the exclusive property of MealMate.
+
+Unauthorized copying, modification, or redistribution is prohibited.
+
+---
+
+# 10. System Availability
+
+While we strive for uninterrupted service, MealMate does not guarantee continuous availability.
+
+Maintenance, upgrades, network failures, or technical issues may temporarily affect services.
+
+---
+
+# 11. Limitation of Liability
+
+MealMate shall not be liable for indirect, incidental, or consequential damages arising from:
+
+* Service interruptions
+* Network failures
+* Delayed notifications
+* Force majeure events
+* User-provided incorrect information
+
+Our liability is limited to the amount paid for the affected order where required by applicable law.
+
+---
+
+# 12. Changes to Terms
+
+MealMate reserves the right to modify these Terms at any time.
+
+Continued use of the platform indicates acceptance of the revised Terms.
+
+---
+
+# 13. Contact
+
+**Support Email:** [support.mealmate.team@gmail.com](mailto:support.mealmate.team@gmail.com)
+
+**Phone:** +91 97233 52315
+
+**© 2026 MealMate Nourishing Moments. All Rights Reserved.**
