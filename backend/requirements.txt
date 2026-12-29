@@ -1,0 +1,39 @@
+# ─────────────────────────────────────────────
+# Python dependencies – Tiffin Backend
+# ─────────────────────────────────────────────
+
+# Core Framework
+Django==5.1.4
+djangorestframework==3.15.2
+djangorestframework-simplejwt==5.3.1  # JWT auth tokens
+
+# Database
+psycopg2-binary==2.9.10          # PostgreSQL adapter (binary for easy install)
+dj-database-url==2.3.0           # Parse DATABASE_URL env var
+
+# Redis & Caching
+redis==5.2.1                     # Redis Python client
+django-redis==5.4.0              # Django cache backend for Redis
+
+# Channels (WebSockets / real-time – configured but not yet used)
+channels==4.2.0
+channels-redis==4.2.0
+
+# CORS (allow frontend on port 5173 to call backend)
+django-cors-headers==4.6.0
+
+# Environment Variables
+python-decouple==3.8             # Read .env files cleanly
+
+# Static Files
+whitenoise==6.8.2                # Serve static files from Django
+
+# Utilities
+Pillow==11.1.0                   # Image processing (for future menu item photos)
+gunicorn==23.0.0                 # Production WSGI server (ready for prod)
+daphne==4.1.2                    # Production ASGI server (HTTP + WebSocket)
+
+# Machine Learning
+pandas==2.2.3                    # DataFrame manipulation for order history
+scikit-learn==1.5.2              # Ridge regression + Logistic regression models
+numpy==2.2.3                     # Numerical operations (pandas dep) — 2.x required for Python 3.13 wheels
